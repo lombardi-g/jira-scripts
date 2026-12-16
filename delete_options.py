@@ -58,7 +58,6 @@ def delete_option(option_id, option_value):
             print(f"Deleted: {option_value} (ID: {option_id})")
             return True
         elif response.status_code == 404:
-            # Happens if a cascading child option was already removed with its parent
             print(f"Skipped (already deleted): {option_value} (ID: {option_id})")
             return True
         elif response.status_code == 429:
